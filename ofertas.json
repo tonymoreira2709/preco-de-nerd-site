@@ -1,4 +1,21 @@
 {
-  "atualizado": null,
-  "ofertas": []
+  "atualizado": "2026-12-07T18:30:00-03:00",
+  "ofertas": [
+    {
+      "nome": "Headset Gamer Warrior Rama PH299 P2 Verde",
+      "preco": "R$ 47,41",
+      "antes": "R$ 199,90",
+      "loja": "Magalu",
+      "url": "https://www.magazinevoce.com.br/magazineprecodenerd/headset-gamer-warrior-rama-ph299-para-pc-xbox-one-e-ps4-p2-verde/p/231759000/ea/hdga/",
+      "foto": "ofertas/warrior-rama-ph299.jpg"
+    },
+    {
+      "nome": "Teclado Gamer Mecânico 60% RGB Switch Blue",
+      "preco": "R$ 119,90",
+      "antes": "R$ 199,90",
+      "loja": "Mercado Livre",
+      "url": "https://meli.la/24HXyTG",
+      "foto": "ofertas/teclado-mecanico-60-rgb.jpg"
+    }
+  ]
 }
