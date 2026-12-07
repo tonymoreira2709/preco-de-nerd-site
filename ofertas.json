@@ -1,29 +1,29 @@
 {
-  "atualizado": "2026-12-07T19:30:00-03:00",
+  "atualizado": "2026-12-07T21:00:00-03:00",
   "ofertas": [
     {
-      "nome": "Monitor LG 22\" FHD 120Hz 22U403A-B",
-      "preco": "R$ 367,91",
-      "antes": "R$ 639,90",
+      "nome": "Motorola Edge 60 Fusion 5G 256GB",
+      "preco": "R$ 1.709,10",
+      "antes": "R$ 3.299",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/1XLYRnL",
-      "foto": "ofertas/monitor-lg-22u403a.jpg"
+      "url": "https://meli.la/1wZLicg",
+      "foto": "ofertas/moto-edge-60-fusion.jpg"
     },
     {
-      "nome": "Monitor Gamer AOC AGON G42 27\" 200Hz G-Sync",
-      "preco": "R$ 779",
-      "antes": "R$ 1.049",
+      "nome": "Roku Streaming Stick HD/FHD",
+      "preco": "R$ 189,91",
+      "antes": "R$ 399,90",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/2hBBJuV",
-      "foto": "ofertas/monitor-aoc-agon-g42.jpg"
+      "url": "https://meli.la/1KdCTrQ",
+      "foto": "ofertas/roku-streaming-stick.jpg"
     },
     {
-      "nome": "Processador AMD Ryzen 7 5700X AM4",
-      "preco": "R$ 1.167,48",
-      "antes": "R$ 1.669",
+      "nome": "Headset Logitech H390 USB-A",
+      "preco": "R$ 181,90",
+      "antes": "R$ 229,90",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/19AEDNe",
-      "foto": "ofertas/ryzen-7-5700x.jpg"
+      "url": "https://meli.la/1k8S2MF",
+      "foto": "ofertas/logitech-h390.jpg"
     }
   ]
 }
