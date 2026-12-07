@@ -1,21 +1,29 @@
 {
-  "atualizado": "2026-12-07T18:30:00-03:00",
+  "atualizado": "2026-12-07T19:30:00-03:00",
   "ofertas": [
     {
-      "nome": "Headset Gamer Warrior Rama PH299 P2 Verde",
-      "preco": "R$ 47,41",
-      "antes": "R$ 199,90",
-      "loja": "Magalu",
-      "url": "https://www.magazinevoce.com.br/magazineprecodenerd/headset-gamer-warrior-rama-ph299-para-pc-xbox-one-e-ps4-p2-verde/p/231759000/ea/hdga/",
-      "foto": "ofertas/warrior-rama-ph299.jpg"
+      "nome": "Monitor LG 22\" FHD 120Hz 22U403A-B",
+      "preco": "R$ 367,91",
+      "antes": "R$ 639,90",
+      "loja": "Mercado Livre",
+      "url": "https://meli.la/1XLYRnL",
+      "foto": "ofertas/monitor-lg-22u403a.jpg"
     },
     {
-      "nome": "Teclado Gamer Mecânico 60% RGB Switch Blue",
-      "preco": "R$ 119,90",
-      "antes": "R$ 199,90",
+      "nome": "Monitor Gamer AOC AGON G42 27\" 200Hz G-Sync",
+      "preco": "R$ 779",
+      "antes": "R$ 1.049",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/24HXyTG",
-      "foto": "ofertas/teclado-mecanico-60-rgb.jpg"
+      "url": "https://meli.la/2hBBJuV",
+      "foto": "ofertas/monitor-aoc-agon-g42.jpg"
+    },
+    {
+      "nome": "Processador AMD Ryzen 7 5700X AM4",
+      "preco": "R$ 1.167,48",
+      "antes": "R$ 1.669",
+      "loja": "Mercado Livre",
+      "url": "https://meli.la/19AEDNe",
+      "foto": "ofertas/ryzen-7-5700x.jpg"
     }
   ]
 }
