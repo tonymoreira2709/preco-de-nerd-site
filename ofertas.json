@@ -1,12 +1,26 @@
 {
-  "atualizado": "2026-12-08T16:45:00-03:00",
+  "atualizado": "2026-12-08T18:25:00-03:00",
   "ofertas": [
     {
-      "nome": "Apple AirPods Pro 3",
-      "preco": "R$ 1.829,99",
+      "nome": "Mesa Digitalizadora Huion Inspiroy H430P",
+      "preco": "R$ 199,00",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/1dMAbDc",
-      "foto": "ofertas/apple-airpods-pro-3.jpg"
+      "url": "https://meli.la/2Nesx1Z",
+      "foto": "ofertas/mesa-huion-h430p.jpg"
+    },
+    {
+      "nome": "Mesa Digitalizadora Tomate MTM-1106 11,6\"",
+      "preco": "R$ 180,31",
+      "loja": "Mercado Livre",
+      "url": "https://meli.la/1YHT5oc",
+      "foto": "ofertas/mesa-tomate-mtm1106.jpg"
+    },
+    {
+      "nome": "Mesa Digitalizadora Gaomon S620",
+      "preco": "R$ 231,00",
+      "loja": "Mercado Livre",
+      "url": "https://meli.la/1sHKzNo",
+      "foto": "ofertas/mesa-gaomon-s620.jpg"
     }
   ]
 }
