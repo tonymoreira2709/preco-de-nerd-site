@@ -1,28 +1,29 @@
 {
-  "atualizado": "2026-12-08T06:30:00-03:00",
+  "atualizado": "2026-12-08T07:30:00-03:00",
   "ofertas": [
     {
-      "nome": "Impressora Canon Pixma G3110 tanque de tinta",
-      "preco": "R$ 730,79",
-      "antes": "R$ 1.099",
+      "nome": "Nintendo Switch OLED 64GB + Super Mario Bros Wonder",
+      "preco": "R$ 2.079",
+      "antes": "R$ 2.999,90",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/2GRCmLi",
-      "foto": "ofertas/canon-pixma-g3110.jpg"
+      "url": "https://meli.la/2vHqhBE",
+      "foto": "ofertas/nintendo-switch-oled-mario.jpg"
     },
     {
-      "nome": "Câmera Intelbras iM5 SC Wi-Fi Full HD",
-      "preco": "R$ 199,92",
-      "antes": "R$ 314,90",
+      "nome": "Headset Gamer Razer BlackShark V2 X",
+      "preco": "R$ 279,30",
+      "antes": "R$ 399,99",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/2UzgRGF",
-      "foto": "ofertas/intelbras-im5-sc.jpg"
+      "url": "https://meli.la/276GFyL",
+      "foto": "ofertas/razer-blackshark-v2x.jpg"
     },
     {
-      "nome": "JBL PartyBox Encore 2 com 2 microfones",
-      "preco": "R$ 1.833,05",
+      "nome": "Controle Sony DualSense PS5 Branco",
+      "preco": "R$ 399",
+      "antes": "R$ 420",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/2isvFVr",
-      "foto": "ofertas/jbl-partybox-encore-2.jpg"
+      "url": "https://meli.la/1KthDMX",
+      "foto": "ofertas/dualsense-ps5-branco.jpg"
     }
   ]
 }
