@@ -1,27 +1,27 @@
 {
-  "atualizado": "2026-12-07T23:00:00-03:00",
+  "atualizado": "2026-12-07T23:45:00-03:00",
   "ofertas": [
     {
-      "nome": "Smart TV TCL 50\" QLED 4K Google TV 50P7L",
-      "preco": "R$ 2.137,52",
+      "nome": "Mouse Logitech G Pro X Superlight 2 DEX",
+      "preco": "R$ 629,90",
+      "antes": "R$ 699,90",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/1RoPJio",
-      "foto": "ofertas/smart-tv-tcl-50-qled.jpg"
+      "url": "https://meli.la/22K2bTL",
+      "foto": "ofertas/logitech-gpro-x-superlight-2.jpg"
     },
     {
-      "nome": "Echo Show 5 3ª geração com Alexa",
-      "preco": "R$ 633,72",
-      "antes": "R$ 849",
+      "nome": "Tablet Lenovo Idea Tab 11\" 2.5K 128GB",
+      "preco": "R$ 1.439,28",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/1qBfrT5",
-      "foto": "ofertas/echo-show-5.jpg"
+      "url": "https://meli.la/1WF1e84",
+      "foto": "ofertas/lenovo-idea-tab-11.jpg"
     },
     {
-      "nome": "Motorola Moto G17 256GB",
-      "preco": "R$ 949,05",
+      "nome": "Access Point Intelbras AP 1250 AC Max",
+      "preco": "R$ 603,74",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/1MTH1hH",
-      "foto": "ofertas/moto-g17-256gb.jpg"
+      "url": "https://meli.la/2i19YPU",
+      "foto": "ofertas/intelbras-ap-1250.jpg"
     }
   ]
 }
