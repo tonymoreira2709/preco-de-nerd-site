@@ -1,29 +1,28 @@
 {
-  "atualizado": "2026-12-07T21:00:00-03:00",
+  "atualizado": "2026-12-07T22:00:00-03:00",
   "ofertas": [
     {
-      "nome": "Motorola Edge 60 Fusion 5G 256GB",
-      "preco": "R$ 1.709,10",
-      "antes": "R$ 3.299",
+      "nome": "Controle Xbox Series X|S Robot White",
+      "preco": "R$ 377,69",
+      "antes": "R$ 599",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/1wZLicg",
-      "foto": "ofertas/moto-edge-60-fusion.jpg"
+      "url": "https://meli.la/19rh8BF",
+      "foto": "ofertas/controle-xbox-robot-white.jpg"
     },
     {
-      "nome": "Roku Streaming Stick HD/FHD",
-      "preco": "R$ 189,91",
-      "antes": "R$ 399,90",
+      "nome": "Monitor LG UltraWide 29\" 21:9 29WQ500B",
+      "preco": "R$ 1.159",
+      "antes": "R$ 1.549,40",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/1KdCTrQ",
-      "foto": "ofertas/roku-streaming-stick.jpg"
+      "url": "https://meli.la/1iu5YaQ",
+      "foto": "ofertas/monitor-lg-ultrawide-29.jpg"
     },
     {
-      "nome": "Headset Logitech H390 USB-A",
-      "preco": "R$ 181,90",
-      "antes": "R$ 229,90",
+      "nome": "Processador AMD Ryzen 5 5500 AM4",
+      "preco": "R$ 575,12",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/1k8S2MF",
-      "foto": "ofertas/logitech-h390.jpg"
+      "url": "https://meli.la/1kANwf3",
+      "foto": "ofertas/ryzen-5-5500.jpg"
     }
   ]
 }
