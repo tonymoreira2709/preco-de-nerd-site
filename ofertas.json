@@ -1,29 +1,28 @@
 {
-  "atualizado": "2026-12-08T07:30:00-03:00",
+  "atualizado": "2026-12-08T13:00:00-03:00",
   "ofertas": [
     {
-      "nome": "Nintendo Switch OLED 64GB + Super Mario Bros Wonder",
-      "preco": "R$ 2.079",
-      "antes": "R$ 2.999,90",
+      "nome": "Câmera Intelbras iM4 C Wi-Fi Full HD 360°",
+      "preco": "R$ 207,92",
+      "antes": "R$ 339,90",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/2vHqhBE",
-      "foto": "ofertas/nintendo-switch-oled-mario.jpg"
+      "url": "https://meli.la/1wPb2y9",
+      "foto": "ofertas/intelbras-im4c-360.jpg"
     },
     {
-      "nome": "Headset Gamer Razer BlackShark V2 X",
-      "preco": "R$ 279,30",
-      "antes": "R$ 399,99",
+      "nome": "Smartwatch Amazfit Bip 6 com GPS",
+      "preco": "R$ 527,12",
+      "antes": "R$ 599",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/276GFyL",
-      "foto": "ofertas/razer-blackshark-v2x.jpg"
+      "url": "https://meli.la/2Xtuz1w",
+      "foto": "ofertas/amazfit-bip-6.jpg"
     },
     {
-      "nome": "Controle Sony DualSense PS5 Branco",
-      "preco": "R$ 399",
-      "antes": "R$ 420",
+      "nome": "Smartwatch Redmi Watch 6 Active",
+      "preco": "R$ 315",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/1KthDMX",
-      "foto": "ofertas/dualsense-ps5-branco.jpg"
+      "url": "https://meli.la/2xtbkro",
+      "foto": "ofertas/redmi-watch-6-active.jpg"
     }
   ]
 }
