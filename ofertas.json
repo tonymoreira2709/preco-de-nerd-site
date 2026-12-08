@@ -1,27 +1,28 @@
 {
-  "atualizado": "2026-12-07T23:45:00-03:00",
+  "atualizado": "2026-12-08T06:30:00-03:00",
   "ofertas": [
     {
-      "nome": "Mouse Logitech G Pro X Superlight 2 DEX",
-      "preco": "R$ 629,90",
-      "antes": "R$ 699,90",
+      "nome": "Impressora Canon Pixma G3110 tanque de tinta",
+      "preco": "R$ 730,79",
+      "antes": "R$ 1.099",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/22K2bTL",
-      "foto": "ofertas/logitech-gpro-x-superlight-2.jpg"
+      "url": "https://meli.la/2GRCmLi",
+      "foto": "ofertas/canon-pixma-g3110.jpg"
     },
     {
-      "nome": "Tablet Lenovo Idea Tab 11\" 2.5K 128GB",
-      "preco": "R$ 1.439,28",
+      "nome": "Câmera Intelbras iM5 SC Wi-Fi Full HD",
+      "preco": "R$ 199,92",
+      "antes": "R$ 314,90",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/1WF1e84",
-      "foto": "ofertas/lenovo-idea-tab-11.jpg"
+      "url": "https://meli.la/2UzgRGF",
+      "foto": "ofertas/intelbras-im5-sc.jpg"
     },
     {
-      "nome": "Access Point Intelbras AP 1250 AC Max",
-      "preco": "R$ 603,74",
+      "nome": "JBL PartyBox Encore 2 com 2 microfones",
+      "preco": "R$ 1.833,05",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/2i19YPU",
-      "foto": "ofertas/intelbras-ap-1250.jpg"
+      "url": "https://meli.la/2isvFVr",
+      "foto": "ofertas/jbl-partybox-encore-2.jpg"
     }
   ]
 }
