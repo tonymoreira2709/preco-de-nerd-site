@@ -1,27 +1,12 @@
 {
-  "atualizado": "2026-12-08T17:20:00-03:00",
+  "atualizado": "2026-12-08T16:45:00-03:00",
   "ofertas": [
     {
-      "nome": "Webcam Emeet C60e 4K com 2 microfones",
-      "preco": "R$ 195,59",
-      "antes": "R$ 259,00",
+      "nome": "Apple AirPods Pro 3",
+      "preco": "R$ 1.829,99",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/2zqrjmP",
-      "foto": "ofertas/webcam-emeet-c60e-4k.jpg"
-    },
-    {
-      "nome": "Multifuncional HP Laser 355sdnw",
-      "preco": "R$ 1.561,47",
-      "loja": "Mercado Livre",
-      "url": "https://meli.la/2baEq8P",
-      "foto": "ofertas/hp-laser-355sdnw.jpg"
-    },
-    {
-      "nome": "AMS Lite Bambu Lab multicor A1 e A1 Mini",
-      "preco": "R$ 1.939,99",
-      "loja": "Mercado Livre",
-      "url": "https://meli.la/2yBWWsA",
-      "foto": "ofertas/ams-lite-bambu-lab.jpg"
+      "url": "https://meli.la/1dMAbDc",
+      "foto": "ofertas/apple-airpods-pro-3.jpg"
     }
   ]
 }
