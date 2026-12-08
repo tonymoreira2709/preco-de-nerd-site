@@ -1,28 +1,27 @@
 {
-  "atualizado": "2026-12-08T13:00:00-03:00",
+  "atualizado": "2026-12-08T17:20:00-03:00",
   "ofertas": [
     {
-      "nome": "Câmera Intelbras iM4 C Wi-Fi Full HD 360°",
-      "preco": "R$ 207,92",
-      "antes": "R$ 339,90",
+      "nome": "Webcam Emeet C60e 4K com 2 microfones",
+      "preco": "R$ 195,59",
+      "antes": "R$ 259,00",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/1wPb2y9",
-      "foto": "ofertas/intelbras-im4c-360.jpg"
+      "url": "https://meli.la/2zqrjmP",
+      "foto": "ofertas/webcam-emeet-c60e-4k.jpg"
     },
     {
-      "nome": "Smartwatch Amazfit Bip 6 com GPS",
-      "preco": "R$ 527,12",
-      "antes": "R$ 599",
+      "nome": "Multifuncional HP Laser 355sdnw",
+      "preco": "R$ 1.561,47",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/2Xtuz1w",
-      "foto": "ofertas/amazfit-bip-6.jpg"
+      "url": "https://meli.la/2baEq8P",
+      "foto": "ofertas/hp-laser-355sdnw.jpg"
     },
     {
-      "nome": "Smartwatch Redmi Watch 6 Active",
-      "preco": "R$ 315",
+      "nome": "AMS Lite Bambu Lab multicor A1 e A1 Mini",
+      "preco": "R$ 1.939,99",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/2xtbkro",
-      "foto": "ofertas/redmi-watch-6-active.jpg"
+      "url": "https://meli.la/2yBWWsA",
+      "foto": "ofertas/ams-lite-bambu-lab.jpg"
     }
   ]
 }
