@@ -1,26 +1,27 @@
 {
-  "atualizado": "2026-12-08T22:15:00-03:00",
+  "atualizado": "2026-12-09T00:10:00-03:00",
   "ofertas": [
     {
-      "nome": "Access Point Ubiquiti UniFi U7 Lite",
-      "preco": "R$ 882,96",
+      "nome": "Drone DJI Lito 1 Fly More Combo",
+      "preco": "R$ 4.229,99",
+      "antes": "R$ 5.790,00",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/17GiaSa",
-      "foto": "ofertas/ubiquiti-u7-lite.jpg"
+      "url": "https://meli.la/1dFspNs",
+      "foto": "ofertas/dji-lito-1-fly-more.jpg"
     },
     {
-      "nome": "Placa-mãe ASUS TUF Gaming B550M-PLUS",
-      "preco": "R$ 699,48",
+      "nome": "Nintendo Switch + Mario Bros. Wonder",
+      "preco": "R$ 2.149,90",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/1cXaAuq",
-      "foto": "ofertas/asus-tuf-b550m-plus.jpg"
+      "url": "https://meli.la/1ReBMSB",
+      "foto": "ofertas/switch-mario-wonder.jpg"
     },
     {
-      "nome": "Fone QCY T13 Pro com ANC",
-      "preco": "R$ 179,00",
+      "nome": "Nintendo Switch Lite 32GB Cinza",
+      "preco": "R$ 1.420,94",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/2XMfhSQ",
-      "foto": "ofertas/qcy-t13-pro.jpg"
+      "url": "https://meli.la/2qVqvcJ",
+      "foto": "ofertas/switch-lite-cinza.jpg"
     }
   ]
 }
