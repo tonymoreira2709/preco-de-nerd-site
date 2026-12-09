@@ -1,8 +1,8 @@
 {
-  "atualizado": "2026-12-09T14:20:00-03:00",
+  "atualizado": "2026-12-09T16:25:00-03:00",
   "ofertas": [
-    { "nome": "Roteador TP-Link EX1500 Wi-Fi 6 AX1500", "preco": "R$ 196,00", "loja": "Mercado Livre", "url": "https://meli.la/1UQpKKN", "foto": "ofertas/tplink-ex1500.jpg" },
-    { "nome": "Monitor Samsung Odyssey G5 27\" QHD 165Hz", "preco": "R$ 956,17", "loja": "Mercado Livre", "url": "https://meli.la/1ocecqB", "foto": "ofertas/samsung-odyssey-g5-27.jpg" },
-    { "nome": "Headset Gamer JBL Quantum 120", "preco": "R$ 201,13", "antes": "R$ 249,00", "loja": "Mercado Livre", "url": "https://meli.la/2n5vzwu", "foto": "ofertas/jbl-quantum-120.jpg" }
+    { "nome": "Hub USB-C Anker 7 em 1", "preco": "R$ 158,97", "loja": "Mercado Livre", "url": "https://meli.la/28LTeGs", "foto": "ofertas/anker-hub-7em1.jpg" },
+    { "nome": "Smartwatch Huawei Watch Fit 4", "preco": "R$ 739,99", "loja": "Mercado Livre", "url": "https://meli.la/2iBnCRL", "foto": "ofertas/huawei-watch-fit-4.jpg" },
+    { "nome": "Nobreak APC Back-UPS 1500VA Bivolt", "preco": "R$ 835,99", "loja": "Mercado Livre", "url": "https://meli.la/24EBbFj", "foto": "ofertas/nobreak-apc-1500va.jpg" }
   ]
 }
