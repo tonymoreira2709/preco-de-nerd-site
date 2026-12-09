@@ -1,26 +1,26 @@
 {
-  "atualizado": "2026-12-08T20:20:00-03:00",
+  "atualizado": "2026-12-08T22:15:00-03:00",
   "ofertas": [
     {
-      "nome": "Microfone Lapela Hollyland Lark A1 Duo USB-C",
-      "preco": "R$ 299,20",
+      "nome": "Access Point Ubiquiti UniFi U7 Lite",
+      "preco": "R$ 882,96",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/1ciJHMi",
-      "foto": "ofertas/hollyland-lark-a1-duo.jpg"
+      "url": "https://meli.la/17GiaSa",
+      "foto": "ofertas/ubiquiti-u7-lite.jpg"
     },
     {
-      "nome": "Amazon Echo Show 8 com Alexa",
-      "preco": "R$ 1.359,12",
+      "nome": "Placa-mãe ASUS TUF Gaming B550M-PLUS",
+      "preco": "R$ 699,48",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/19gd5Y4",
-      "foto": "ofertas/echo-show-8.jpg"
+      "url": "https://meli.la/1cXaAuq",
+      "foto": "ofertas/asus-tuf-b550m-plus.jpg"
     },
     {
-      "nome": "HD Externo Toshiba Canvio Basics 1TB",
-      "preco": "R$ 748,00",
+      "nome": "Fone QCY T13 Pro com ANC",
+      "preco": "R$ 179,00",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/1L1bkcV",
-      "foto": "ofertas/hd-toshiba-canvio-1tb.jpg"
+      "url": "https://meli.la/2XMfhSQ",
+      "foto": "ofertas/qcy-t13-pro.jpg"
     }
   ]
 }
