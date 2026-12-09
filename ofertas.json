@@ -1,8 +1,7 @@
 {
-  "atualizado": "2026-12-09T16:25:00-03:00",
+  "atualizado": "2026-12-09T19:30:00-03:00",
   "ofertas": [
-    { "nome": "Hub USB-C Anker 7 em 1", "preco": "R$ 158,97", "loja": "Mercado Livre", "url": "https://meli.la/28LTeGs", "foto": "ofertas/anker-hub-7em1.jpg" },
-    { "nome": "Smartwatch Huawei Watch Fit 4", "preco": "R$ 739,99", "loja": "Mercado Livre", "url": "https://meli.la/2iBnCRL", "foto": "ofertas/huawei-watch-fit-4.jpg" },
-    { "nome": "Nobreak APC Back-UPS 1500VA Bivolt", "preco": "R$ 835,99", "loja": "Mercado Livre", "url": "https://meli.la/24EBbFj", "foto": "ofertas/nobreak-apc-1500va.jpg" }
+    { "nome": "Fonte Cooler Master MWE Gold 650 V3", "preco": "R$ 365,41", "loja": "Mercado Livre", "url": "https://meli.la/24qTp9b", "foto": "ofertas/fonte-cooler-master-mwe-650.jpg" },
+    { "nome": "Water Cooler Cooler Master MasterLiquid 360 Core II", "preco": "R$ 465,90", "loja": "Mercado Livre", "url": "https://meli.la/1Dkhpid", "foto": "ofertas/watercooler-cm-360-core-ii.jpg" }
   ]
 }
