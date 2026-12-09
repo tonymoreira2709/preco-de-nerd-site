@@ -1,27 +1,11 @@
 {
-  "atualizado": "2026-12-09T00:10:00-03:00",
+  "atualizado": "2026-12-09T11:20:00-03:00",
   "ofertas": [
-    {
-      "nome": "Drone DJI Lito 1 Fly More Combo",
-      "preco": "R$ 4.229,99",
-      "antes": "R$ 5.790,00",
-      "loja": "Mercado Livre",
-      "url": "https://meli.la/1dFspNs",
-      "foto": "ofertas/dji-lito-1-fly-more.jpg"
-    },
-    {
-      "nome": "Nintendo Switch + Mario Bros. Wonder",
-      "preco": "R$ 2.149,90",
-      "loja": "Mercado Livre",
-      "url": "https://meli.la/1ReBMSB",
-      "foto": "ofertas/switch-mario-wonder.jpg"
-    },
-    {
-      "nome": "Nintendo Switch Lite 32GB Cinza",
-      "preco": "R$ 1.420,94",
-      "loja": "Mercado Livre",
-      "url": "https://meli.la/2qVqvcJ",
-      "foto": "ofertas/switch-lite-cinza.jpg"
-    }
+    { "nome": "Teclado Mecânico Redragon Draconic Pro 60%", "preco": "R$ 231,66", "loja": "Mercado Livre", "url": "https://meli.la/2LxxYNF", "foto": "ofertas/redragon-draconic-pro.jpg" },
+    { "nome": "Kit Logitech MK295 Silencioso", "preco": "R$ 170,23", "loja": "Mercado Livre", "url": "https://meli.la/1eF2orv", "foto": "ofertas/logitech-mk295.jpg" },
+    { "nome": "Webcam Logitech C922 Pro Stream", "preco": "R$ 481,81", "loja": "Mercado Livre", "url": "https://meli.la/2CFk3kr", "foto": "ofertas/logitech-c922.jpg" },
+    { "nome": "Kit Logitech MK250 Bluetooth", "preco": "R$ 124,15", "loja": "Mercado Livre", "url": "https://meli.la/187agpY", "foto": "ofertas/logitech-mk250.jpg" },
+    { "nome": "Mouse Gamer Logitech G305 Lightspeed", "preco": "R$ 184,60", "loja": "Mercado Livre", "url": "https://meli.la/1dw1S67", "foto": "ofertas/logitech-g305.jpg" },
+    { "nome": "Suporte Articulado ELG F80N", "preco": "R$ 122,66", "loja": "Mercado Livre", "url": "https://meli.la/1aSf5gB", "foto": "ofertas/suporte-elg-f80n.jpg" }
   ]
 }
