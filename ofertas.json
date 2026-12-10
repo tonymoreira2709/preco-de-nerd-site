@@ -1,8 +1,8 @@
 {
-  "atualizado": "2026-12-09T21:50:00-03:00",
+  "atualizado": "2026-12-10T00:10:00-03:00",
   "ofertas": [
-    { "nome": "Fone Soundcore P40i da Anker com ANC", "preco": "R$ 299,00", "loja": "Mercado Livre", "url": "https://meli.la/27QrMvx", "foto": "ofertas/soundcore-p40i.jpg" },
-    { "nome": "Headphone Ugreen HiTune Max5c ANC", "preco": "R$ 198,00", "loja": "Mercado Livre", "url": "https://meli.la/2tZvgDo", "foto": "ofertas/ugreen-hitune-max5c.jpg" },
-    { "nome": "Placa de Rede TP-Link Archer TX50E", "preco": "R$ 262,00", "loja": "Mercado Livre", "url": "https://meli.la/2R7fCJe", "foto": "ofertas/tplink-archer-tx50e.jpg" }
+    { "nome": "Câmera de Ação GoPro HERO12 Black", "preco": "R$ 1.943,10", "loja": "Mercado Livre", "url": "https://meli.la/2cKaoth", "foto": "ofertas/gopro-hero12-black.jpg" },
+    { "nome": "Headset Logitech Zone Vibe 100 Wireless", "preco": "R$ 440,59", "loja": "Mercado Livre", "url": "https://meli.la/1osFZhr", "foto": "ofertas/logitech-zone-vibe-100.jpg" },
+    { "nome": "Webcam Logitech Brio 100 Full HD", "preco": "R$ 207,90", "loja": "Mercado Livre", "url": "https://meli.la/2pvwwcD", "foto": "ofertas/logitech-brio-100.jpg" }
   ]
 }
