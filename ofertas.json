@@ -1,8 +1,7 @@
 {
-  "atualizado": "2026-12-10T00:10:00-03:00",
+  "atualizado": "2026-12-10T06:25:00-03:00",
   "ofertas": [
-    { "nome": "Câmera de Ação GoPro HERO12 Black", "preco": "R$ 1.943,10", "loja": "Mercado Livre", "url": "https://meli.la/2cKaoth", "foto": "ofertas/gopro-hero12-black.jpg" },
-    { "nome": "Headset Logitech Zone Vibe 100 Wireless", "preco": "R$ 440,59", "loja": "Mercado Livre", "url": "https://meli.la/1osFZhr", "foto": "ofertas/logitech-zone-vibe-100.jpg" },
-    { "nome": "Webcam Logitech Brio 100 Full HD", "preco": "R$ 207,90", "loja": "Mercado Livre", "url": "https://meli.la/2pvwwcD", "foto": "ofertas/logitech-brio-100.jpg" }
+    { "nome": "Fechadura Inteligente Intelbras MFR 2020 V", "preco": "R$ 388,80", "antes": "R$ 569,90", "loja": "Mercado Livre", "url": "https://meli.la/1f3VmTi", "foto": "ofertas/intelbras-mfr-2020-v.jpg" },
+    { "nome": "Câmera Inteligente Intelbras iM3 C", "preco": "R$ 159,92", "loja": "Mercado Livre", "url": "https://meli.la/1A6Yr8g", "foto": "ofertas/intelbras-im3-c.jpg" }
   ]
 }
