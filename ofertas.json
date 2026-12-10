@@ -1,7 +1,8 @@
 {
-  "atualizado": "2026-12-10T06:25:00-03:00",
+  "atualizado": "2026-12-10T08:55:00-03:00",
   "ofertas": [
-    { "nome": "Fechadura Inteligente Intelbras MFR 2020 V", "preco": "R$ 388,80", "antes": "R$ 569,90", "loja": "Mercado Livre", "url": "https://meli.la/1f3VmTi", "foto": "ofertas/intelbras-mfr-2020-v.jpg" },
-    { "nome": "Câmera Inteligente Intelbras iM3 C", "preco": "R$ 159,92", "loja": "Mercado Livre", "url": "https://meli.la/1A6Yr8g", "foto": "ofertas/intelbras-im3-c.jpg" }
+    { "nome": "Power Bank Anker MagGo Qi2 10.000mAh", "preco": "R$ 399,00", "antes": "R$ 912,00", "loja": "Mercado Livre", "url": "https://meli.la/2h8PzYA", "foto": "ofertas/anker-maggo-qi2.jpg" },
+    { "nome": "Power Bank Anker Zolo 10.000mAh 22,5W", "preco": "R$ 195,99", "antes": "R$ 659,00", "loja": "Mercado Livre", "url": "https://meli.la/1bxdgFs", "foto": "ofertas/anker-zolo-10000.jpg" },
+    { "nome": "Fechadura Digital Intelbras FR 101 V", "preco": "R$ 204,80", "antes": "R$ 309,90", "loja": "Mercado Livre", "url": "https://meli.la/1tXRXbz", "foto": "ofertas/intelbras-fr101v.jpg" }
   ]
 }
