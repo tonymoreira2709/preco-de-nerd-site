@@ -1,7 +1,8 @@
 {
-  "atualizado": "2026-12-09T19:30:00-03:00",
+  "atualizado": "2026-12-09T21:50:00-03:00",
   "ofertas": [
-    { "nome": "Fonte Cooler Master MWE Gold 650 V3", "preco": "R$ 365,41", "loja": "Mercado Livre", "url": "https://meli.la/24qTp9b", "foto": "ofertas/fonte-cooler-master-mwe-650.jpg" },
-    { "nome": "Water Cooler Cooler Master MasterLiquid 360 Core II", "preco": "R$ 465,90", "loja": "Mercado Livre", "url": "https://meli.la/1Dkhpid", "foto": "ofertas/watercooler-cm-360-core-ii.jpg" }
+    { "nome": "Fone Soundcore P40i da Anker com ANC", "preco": "R$ 299,00", "loja": "Mercado Livre", "url": "https://meli.la/27QrMvx", "foto": "ofertas/soundcore-p40i.jpg" },
+    { "nome": "Headphone Ugreen HiTune Max5c ANC", "preco": "R$ 198,00", "loja": "Mercado Livre", "url": "https://meli.la/2tZvgDo", "foto": "ofertas/ugreen-hitune-max5c.jpg" },
+    { "nome": "Placa de Rede TP-Link Archer TX50E", "preco": "R$ 262,00", "loja": "Mercado Livre", "url": "https://meli.la/2R7fCJe", "foto": "ofertas/tplink-archer-tx50e.jpg" }
   ]
 }
