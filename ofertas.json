@@ -1,8 +1,8 @@
 {
-  "atualizado": "2026-12-10T14:45:00-03:00",
+  "atualizado": "2026-12-10T18:55:00-03:00",
   "ofertas": [
-    { "nome": "Câmera TP-Link Tapo C320WS 2K", "preco": "R$ 198,75", "antes": "R$ 329,99", "loja": "Mercado Livre", "url": "https://meli.la/13caHNa", "foto": "ofertas/tapo-c320ws.jpg" },
-    { "nome": "Roteador Gamer TP-Link Archer GE800", "preco": "R$ 3.607,00", "antes": "R$ 7.999,00", "loja": "Mercado Livre", "url": "https://meli.la/1mQSH3L", "foto": "ofertas/tplink-archer-ge800.jpg" },
-    { "nome": "Tablet Huawei MatePad SE 11 128GB", "preco": "R$ 978,11", "antes": "R$ 1.099,00", "loja": "Mercado Livre", "url": "https://meli.la/1Sb4qPE", "foto": "ofertas/huawei-matepad-se11.jpg" }
+    { "nome": "Mouse Gamer HyperX Pulsefire Haste 2", "preco": "R$ 132,51", "antes": "R$ 299,00", "loja": "Mercado Livre", "url": "https://meli.la/1Kmy6KS", "foto": "ofertas/hyperx-pulsefire-haste2.jpg" },
+    { "nome": "Nobreak APC Back-UPS 2200VA 220V", "preco": "R$ 1.695,75", "antes": "R$ 2.975,00", "loja": "Mercado Livre", "url": "https://meli.la/2hrjCPq", "foto": "ofertas/apc-backups-2200va.jpg" },
+    { "nome": "Power Bank Ugreen 20.000mAh PB312", "preco": "R$ 205,02", "antes": "R$ 230,00", "loja": "Mercado Livre", "url": "https://meli.la/1b1e2zH", "foto": "ofertas/ugreen-pb312-20000.jpg" }
   ]
 }
