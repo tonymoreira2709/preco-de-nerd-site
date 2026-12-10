@@ -1,8 +1,29 @@
 {
-  "atualizado": "2026-12-10T18:55:00-03:00",
+  "atualizado": "2026-12-10T20:45:00-03:00",
   "ofertas": [
-    { "nome": "Mouse Gamer HyperX Pulsefire Haste 2", "preco": "R$ 132,51", "antes": "R$ 299,00", "loja": "Mercado Livre", "url": "https://meli.la/1Kmy6KS", "foto": "ofertas/hyperx-pulsefire-haste2.jpg" },
-    { "nome": "Nobreak APC Back-UPS 2200VA 220V", "preco": "R$ 1.695,75", "antes": "R$ 2.975,00", "loja": "Mercado Livre", "url": "https://meli.la/2hrjCPq", "foto": "ofertas/apc-backups-2200va.jpg" },
-    { "nome": "Power Bank Ugreen 20.000mAh PB312", "preco": "R$ 205,02", "antes": "R$ 230,00", "loja": "Mercado Livre", "url": "https://meli.la/1b1e2zH", "foto": "ofertas/ugreen-pb312-20000.jpg" }
+    {
+      "nome": "Headset Gamer Redragon Zeus Lite",
+      "preco": "R$ 136,46",
+      "antes": "R$ 209,00",
+      "loja": "Mercado Livre",
+      "url": "https://meli.la/17Ugg4V",
+      "foto": "ofertas/redragon-zeus-lite.jpg"
+    },
+    {
+      "nome": "Fone JBL Tune 730BT",
+      "preco": "R$ 253,35",
+      "antes": "R$ 359,00",
+      "loja": "Mercado Livre",
+      "url": "https://meli.la/2Zp7nUz",
+      "foto": "ofertas/jbl-tune-730bt.jpg"
+    },
+    {
+      "nome": "JBL PartyBox Encore Essential 2",
+      "preco": "R$ 1.256,72",
+      "antes": "R$ 1.699,00",
+      "loja": "Mercado Livre",
+      "url": "https://meli.la/1ibYAgT",
+      "foto": "ofertas/jbl-partybox-encore-ess2.jpg"
+    }
   ]
 }
