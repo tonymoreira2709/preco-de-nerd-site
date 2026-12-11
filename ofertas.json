@@ -1,29 +1,29 @@
 {
-  "atualizado": "2026-12-11T09:50:00-03:00",
+  "atualizado": "2026-12-11T12:45:00-03:00",
   "ofertas": [
     {
-      "nome": "Samsung Galaxy Fit3",
-      "preco": "R$ 179,10",
-      "antes": "R$ 499,00",
+      "nome": "Fone Aiwa HP-02-B Bluetooth com ANC",
+      "preco": "R$ 119,00",
+      "antes": "R$ 399,99",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/1VxDanG",
-      "foto": "ofertas/galaxy-fit3.jpg"
+      "url": "https://meli.la/2A1zFnC",
+      "foto": "ofertas/aiwa-hp02b.jpg"
     },
     {
-      "nome": "Teclado Mecânico Aula F75",
-      "preco": "R$ 357,93",
-      "antes": "R$ 799,00",
+      "nome": "Headset Gamer Havit Gamenote H656D RGB",
+      "preco": "R$ 79,70",
+      "antes": "R$ 199,00",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/2PqtW2f",
-      "foto": "ofertas/aula-f75.jpg"
+      "url": "https://meli.la/2rerY7R",
+      "foto": "ofertas/havit-h656d.jpg"
     },
     {
-      "nome": "Samsung Galaxy Watch8 40mm",
-      "preco": "R$ 1.079,10",
-      "antes": "R$ 2.707,00",
+      "nome": "Monitor Gamer Philips Evnia 27\" 180Hz",
+      "preco": "R$ 899,90",
+      "antes": "R$ 1.800,00",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/2xkyKBS",
-      "foto": "ofertas/galaxy-watch8-40mm.jpg"
+      "url": "https://meli.la/1qSaEnX",
+      "foto": "ofertas/philips-evnia-27.jpg"
     }
   ]
 }
