@@ -1,29 +1,29 @@
 {
-  "atualizado": "2026-12-11T01:30:00-03:00",
+  "atualizado": "2026-12-11T09:50:00-03:00",
   "ofertas": [
     {
-      "nome": "Monitor Samsung Odyssey G5 27\"",
-      "preco": "R$ 963,34",
-      "antes": "R$ 1.499,00",
-      "loja": "Mercado Livre",
-      "url": "https://meli.la/1ocecqB",
-      "foto": "ofertas/samsung-odyssey-g5-27.jpg"
-    },
-    {
-      "nome": "Fone Edifier W60 com ANC",
-      "preco": "R$ 279,44",
+      "nome": "Samsung Galaxy Fit3",
+      "preco": "R$ 179,10",
       "antes": "R$ 499,00",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/19sFjyc",
-      "foto": "ofertas/edifier-w60-branco.jpg"
+      "url": "https://meli.la/1VxDanG",
+      "foto": "ofertas/galaxy-fit3.jpg"
     },
     {
-      "nome": "Headset Gamer Redragon Zeus Lite",
-      "preco": "R$ 136,46",
-      "antes": "R$ 209,00",
+      "nome": "Teclado Mecânico Aula F75",
+      "preco": "R$ 357,93",
+      "antes": "R$ 799,00",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/17Ugg4V",
-      "foto": "ofertas/redragon-zeus-lite.jpg"
+      "url": "https://meli.la/2PqtW2f",
+      "foto": "ofertas/aula-f75.jpg"
+    },
+    {
+      "nome": "Samsung Galaxy Watch8 40mm",
+      "preco": "R$ 1.079,10",
+      "antes": "R$ 2.707,00",
+      "loja": "Mercado Livre",
+      "url": "https://meli.la/2xkyKBS",
+      "foto": "ofertas/galaxy-watch8-40mm.jpg"
     }
   ]
 }
