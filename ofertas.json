@@ -1,6 +1,14 @@
 {
-  "atualizado": "2026-12-10T23:10:00-03:00",
+  "atualizado": "2026-12-11T01:30:00-03:00",
   "ofertas": [
+    {
+      "nome": "Monitor Samsung Odyssey G5 27\"",
+      "preco": "R$ 963,34",
+      "antes": "R$ 1.499,00",
+      "loja": "Mercado Livre",
+      "url": "https://meli.la/1ocecqB",
+      "foto": "ofertas/samsung-odyssey-g5-27.jpg"
+    },
     {
       "nome": "Fone Edifier W60 com ANC",
       "preco": "R$ 279,44",
@@ -16,14 +24,6 @@
       "loja": "Mercado Livre",
       "url": "https://meli.la/17Ugg4V",
       "foto": "ofertas/redragon-zeus-lite.jpg"
-    },
-    {
-      "nome": "Fone JBL Tune 730BT",
-      "preco": "R$ 253,35",
-      "antes": "R$ 359,00",
-      "loja": "Mercado Livre",
-      "url": "https://meli.la/2Zp7nUz",
-      "foto": "ofertas/jbl-tune-730bt.jpg"
     }
   ]
 }
