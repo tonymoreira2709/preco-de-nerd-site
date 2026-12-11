@@ -1,6 +1,14 @@
 {
-  "atualizado": "2026-12-10T20:45:00-03:00",
+  "atualizado": "2026-12-10T23:10:00-03:00",
   "ofertas": [
+    {
+      "nome": "Fone Edifier W60 com ANC",
+      "preco": "R$ 279,44",
+      "antes": "R$ 499,00",
+      "loja": "Mercado Livre",
+      "url": "https://meli.la/19sFjyc",
+      "foto": "ofertas/edifier-w60-branco.jpg"
+    },
     {
       "nome": "Headset Gamer Redragon Zeus Lite",
       "preco": "R$ 136,46",
@@ -16,14 +24,6 @@
       "loja": "Mercado Livre",
       "url": "https://meli.la/2Zp7nUz",
       "foto": "ofertas/jbl-tune-730bt.jpg"
-    },
-    {
-      "nome": "JBL PartyBox Encore Essential 2",
-      "preco": "R$ 1.256,72",
-      "antes": "R$ 1.699,00",
-      "loja": "Mercado Livre",
-      "url": "https://meli.la/1ibYAgT",
-      "foto": "ofertas/jbl-partybox-encore-ess2.jpg"
     }
   ]
 }
