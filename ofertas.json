@@ -1,29 +1,29 @@
 {
-  "atualizado": "2026-12-11T12:45:00-03:00",
+  "atualizado": "2026-12-12T07:20:00-03:00",
   "ofertas": [
     {
-      "nome": "Fone Aiwa HP-02-B Bluetooth com ANC",
-      "preco": "R$ 119,00",
-      "antes": "R$ 399,99",
+      "nome": "Fone JBL Tune 530C On-Ear",
+      "preco": "R$ 139,00",
+      "antes": "R$ 499,00",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/2A1zFnC",
-      "foto": "ofertas/aiwa-hp02b.jpg"
+      "url": "https://meli.la/18JodDs",
+      "foto": "ofertas/jbl-tune-530c.jpg"
     },
     {
-      "nome": "Headset Gamer Havit Gamenote H656D RGB",
-      "preco": "R$ 79,70",
-      "antes": "R$ 199,00",
+      "nome": "Teclado Redragon Draconic Pro 60% RGB",
+      "preco": "R$ 161,91",
+      "antes": "R$ 449,00",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/2rerY7R",
-      "foto": "ofertas/havit-h656d.jpg"
+      "url": "https://meli.la/2LxxYNF",
+      "foto": "ofertas/redragon-draconic-pro.jpg"
     },
     {
-      "nome": "Monitor Gamer Philips Evnia 27\" 180Hz",
-      "preco": "R$ 899,90",
-      "antes": "R$ 1.800,00",
+      "nome": "Smartwatch Huawei Watch Fit 4 Pro",
+      "preco": "R$ 901,00",
+      "antes": "R$ 2.499,00",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/1qSaEnX",
-      "foto": "ofertas/philips-evnia-27.jpg"
+      "url": "https://meli.la/1evkfwu",
+      "foto": "ofertas/huawei-fit4-pro.jpg"
     }
   ]
 }
