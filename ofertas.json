@@ -1,6 +1,14 @@
 {
-  "atualizado": "2026-12-12T07:20:00-03:00",
+  "atualizado": "2026-12-12T14:30:00-03:00",
   "ofertas": [
+    {
+      "nome": "Processador AMD Ryzen 7 5700 AM4",
+      "preco": "R$ 929,69",
+      "antes": "R$ 2.999,00",
+      "loja": "Mercado Livre",
+      "url": "https://meli.la/1aoGzaR",
+      "foto": "ofertas/ryzen7-5700.jpg"
+    },
     {
       "nome": "Fone JBL Tune 530C On-Ear",
       "preco": "R$ 139,00",
@@ -10,12 +18,28 @@
       "foto": "ofertas/jbl-tune-530c.jpg"
     },
     {
+      "nome": "Power Bank i2GO Turbo 10000mAh 20W",
+      "preco": "R$ 99,90",
+      "antes": "R$ 279,90",
+      "loja": "Mercado Livre",
+      "url": "https://meli.la/1aNzbYb",
+      "foto": "ofertas/i2go-powerbank.jpg"
+    },
+    {
       "nome": "Teclado Redragon Draconic Pro 60% RGB",
       "preco": "R$ 161,91",
       "antes": "R$ 449,00",
       "loja": "Mercado Livre",
       "url": "https://meli.la/2LxxYNF",
       "foto": "ofertas/redragon-draconic-pro.jpg"
+    },
+    {
+      "nome": "Controle Hori Split Pad Pro Sonic Switch",
+      "preco": "R$ 239,85",
+      "antes": "R$ 599,00",
+      "loja": "Mercado Livre",
+      "url": "https://meli.la/1MtCfzD",
+      "foto": "ofertas/hori-split-pad-sonic.jpg"
     },
     {
       "nome": "Smartwatch Huawei Watch Fit 4 Pro",
