@@ -1,53 +1,53 @@
 {
-  "atualizado": "2026-12-12T14:30:00-03:00",
+  "atualizado": "2026-12-14T17:00:00-03:00",
   "ofertas": [
     {
-      "nome": "Processador AMD Ryzen 7 5700 AM4",
-      "preco": "R$ 929,69",
-      "antes": "R$ 2.999,00",
-      "loja": "Mercado Livre",
-      "url": "https://meli.la/1aoGzaR",
-      "foto": "ofertas/ryzen7-5700.jpg"
-    },
-    {
-      "nome": "Fone JBL Tune 530C On-Ear",
-      "preco": "R$ 139,00",
+      "nome": "Roteador Huawei AX2S Wi-Fi 6",
+      "preco": "R$ 169,00",
       "antes": "R$ 499,00",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/18JodDs",
-      "foto": "ofertas/jbl-tune-530c.jpg"
+      "url": "https://meli.la/1eNDf9L",
+      "foto": "ofertas/huawei-ax2s.jpg"
     },
     {
-      "nome": "Power Bank i2GO Turbo 10000mAh 20W",
-      "preco": "R$ 99,90",
-      "antes": "R$ 279,90",
+      "nome": "Fone Soundcore P20i by Anker",
+      "preco": "R$ 120,00",
+      "antes": "R$ 299,00",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/1aNzbYb",
-      "foto": "ofertas/i2go-powerbank.jpg"
+      "url": "https://meli.la/1942TmP",
+      "foto": "ofertas/soundcore-p20i.jpg"
     },
     {
-      "nome": "Teclado Redragon Draconic Pro 60% RGB",
-      "preco": "R$ 161,91",
-      "antes": "R$ 449,00",
+      "nome": "Teclado Redragon Castor Pro RGB",
+      "preco": "R$ 179,91",
+      "antes": "R$ 435,00",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/2LxxYNF",
-      "foto": "ofertas/redragon-draconic-pro.jpg"
+      "url": "https://meli.la/1sNPvPU",
+      "foto": "ofertas/redragon-castor-pro.jpg"
     },
     {
-      "nome": "Controle Hori Split Pad Pro Sonic Switch",
-      "preco": "R$ 239,85",
-      "antes": "R$ 599,00",
+      "nome": "Monitor Gamer Acer Nitro KG0 27\"",
+      "preco": "R$ 623,35",
+      "antes": "R$ 1.367,00",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/1MtCfzD",
-      "foto": "ofertas/hori-split-pad-sonic.jpg"
+      "url": "https://meli.la/1XKQVEw",
+      "foto": "ofertas/acer-nitro-kg0-27.jpg"
     },
     {
-      "nome": "Smartwatch Huawei Watch Fit 4 Pro",
-      "preco": "R$ 901,00",
-      "antes": "R$ 2.499,00",
+      "nome": "Roteador Acer Predator W6x",
+      "preco": "R$ 369,90",
+      "antes": "R$ 799,00",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/1evkfwu",
-      "foto": "ofertas/huawei-fit4-pro.jpg"
+      "url": "https://meli.la/23BXEWJ",
+      "foto": "ofertas/acer-predator-w6x.jpg"
+    },
+    {
+      "nome": "Monitor Gamer AOC B30 21,5\"",
+      "preco": "R$ 406,00",
+      "antes": "R$ 849,90",
+      "loja": "Mercado Livre",
+      "url": "https://meli.la/1dsGLDT",
+      "foto": "ofertas/aoc-b30-215.jpg"
     }
   ]
 }
