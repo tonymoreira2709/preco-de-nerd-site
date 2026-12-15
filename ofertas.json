@@ -1,53 +1,53 @@
 {
-  "atualizado": "2026-12-14T17:00:00-03:00",
+  "atualizado": "2026-12-15T13:20:00-03:00",
   "ofertas": [
     {
-      "nome": "Roteador Huawei AX2S Wi-Fi 6",
-      "preco": "R$ 169,00",
-      "antes": "R$ 499,00",
+      "nome": "Samsung Galaxy Watch8 40mm BT",
+      "preco": "R$ 1.035,90",
+      "antes": "R$ 3.879,90",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/1eNDf9L",
-      "foto": "ofertas/huawei-ax2s.jpg"
+      "url": "https://meli.la/2xkyKBS",
+      "foto": "ofertas/galaxy-watch8-40mm.jpg"
     },
     {
-      "nome": "Fone Soundcore P20i by Anker",
-      "preco": "R$ 120,00",
-      "antes": "R$ 299,00",
+      "nome": "Processador AMD Ryzen 7 5700",
+      "preco": "R$ 929,69",
+      "antes": "R$ 2.999,00",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/1942TmP",
-      "foto": "ofertas/soundcore-p20i.jpg"
+      "url": "https://meli.la/1aoGzaR",
+      "foto": "ofertas/ryzen7-5700.jpg"
     },
     {
-      "nome": "Teclado Redragon Castor Pro RGB",
-      "preco": "R$ 179,91",
-      "antes": "R$ 435,00",
+      "nome": "Monitor Gigabyte GS25F14 24,5\"",
+      "preco": "R$ 628,46",
+      "antes": "R$ 1.999,00",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/1sNPvPU",
-      "foto": "ofertas/redragon-castor-pro.jpg"
+      "url": "https://meli.la/2v7rbvS",
+      "foto": "ofertas/gigabyte-gs25f14.jpg"
     },
     {
-      "nome": "Monitor Gamer Acer Nitro KG0 27\"",
-      "preco": "R$ 623,35",
-      "antes": "R$ 1.367,00",
+      "nome": "Power Bank i2GO Turbo 10000mAh",
+      "preco": "R$ 99,90",
+      "antes": "R$ 279,90",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/1XKQVEw",
-      "foto": "ofertas/acer-nitro-kg0-27.jpg"
+      "url": "https://meli.la/1aNzbYb",
+      "foto": "ofertas/i2go-powerbank.jpg"
     },
     {
-      "nome": "Roteador Acer Predator W6x",
-      "preco": "R$ 369,90",
-      "antes": "R$ 799,00",
+      "nome": "Mouse Redragon King Pro Sem Fio",
+      "preco": "R$ 161,91",
+      "antes": "R$ 428,37",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/23BXEWJ",
-      "foto": "ofertas/acer-predator-w6x.jpg"
+      "url": "https://meli.la/2mMmraa",
+      "foto": "ofertas/redragon-king-pro.jpg"
     },
     {
-      "nome": "Monitor Gamer AOC B30 21,5\"",
-      "preco": "R$ 406,00",
-      "antes": "R$ 849,90",
+      "nome": "Nobreak Intelbras Attiv 1200VA",
+      "preco": "R$ 645,05",
+      "antes": "R$ 1.666,00",
       "loja": "Mercado Livre",
-      "url": "https://meli.la/1dsGLDT",
-      "foto": "ofertas/aoc-b30-215.jpg"
+      "url": "https://meli.la/1JCHMZc",
+      "foto": "ofertas/nobreak-attiv-1200.jpg"
     }
   ]
 }
